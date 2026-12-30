@@ -1,0 +1,43 @@
+{
+  "feature_columns": [
+    "battery_capacity_kwh",
+    "avg_speed_kmh",
+    "vehicle_load_kg",
+    "outside_temp_c",
+    "ac_usage"
+  ],
+  "target_column": "range_km",
+  "random_seed": 42,
+  "test_size": 0.2,
+  "mlp_params": {
+    "hidden_layer_sizes": [
+      32,
+      16
+    ],
+    "activation": "relu",
+    "solver": "adam",
+    "alpha": 0.001,
+    "learning_rate_init": 0.001,
+    "max_iter": 2000,
+    "early_stopping": true,
+    "validation_fraction": 0.15,
+    "n_iter_no_change": 30,
+    "random_state": 42
+  },
+  "metrics_and_verification": {
+    "total_records": 700,
+    "train_records": 560,
+    "test_records": 140,
+    "train_mae_km": 8.446513033303608,
+    "test_mae_km": 10.340702520941363,
+    "n_iter": 1328,
+    "max_iter": 2000,
+    "converged": true,
+    "final_loss": 52.77511347884198,
+    "model_path": "/Users/janmeshravindrarohida/Documents/Electric Vehicle Range Estimator /models/ev_range_pipeline.joblib",
+    "reload_max_abs_diff": 0.0,
+    "sample_actual_km": 345.77,
+    "sample_original_pred_km": 344.0327714889414,
+    "sample_reloaded_pred_km": 344.0327714889414
+  }
+}
